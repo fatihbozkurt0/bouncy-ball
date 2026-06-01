@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gravity Flip</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Gravity Flip</h1>
+    <p>Boşluk tuşuna basarak veya ekrana tıklayarak zıplayın.</p>
+    <div class="game-panel">
+      <canvas id="gameCanvas" width="600" height="700"></canvas>
+      <div id="hud" class="hud hidden">
+        <div>Skor: <span id="score">0</span></div>
+        <div>En yüksek: <span id="highScore">0</span></div>
+        <div>Jeton: <span id="coins">0</span></div>
+      </div>
+      <div id="main-menu" class="overlay">
+        <div class="overlay-panel">
+          <div class="tab-row">
+            <button id="menuTabStart" class="tab active">Başla</button>
+            <button id="menuTabStore" class="tab">Mağaza</button>
+            <button id="menuTabInventory" class="tab">Envanter</button>
+          </div>
+          <div id="menu-start" class="menu-section">
+            <h2>Gravity Flip</h2>
+            <p>Seçili topu kullanarak engelleri geç.</p>
+            <div class="menu-row">
+              <button id="startBtn">Oyuna Başla</button>
+            </div>
+            <div class="menu-info">Seçili top: <span id="selected-skin-label">Neon Blue</span></div>
+            <div class="menu-info">Seçili efekt: <span id="selected-effect-label">Normal</span></div>
+            <div class="menu-info">Mevcut jeton: <span id="menu-coins">0</span></div>
+          </div>
+          <div id="menu-store" class="menu-section hidden">
+            <h2>Mağaza</h2>
+            <p>Jeton kazanmak için engelleri geç. Yeni renk ve animasyonlar burada açılır.</p>
+            <div class="shop-tabs">
+              <button id="shopTabSkins" class="subtab active">Renkler</button>
+              <button id="shopTabEffects" class="subtab">Animasyonlar</button>
+            </div>
+            <div id="shop-skins" class="shop-section">
+              <div id="skin-grid" class="skin-grid"></div>
+            </div>
+            <div id="shop-effects" class="shop-section hidden"></div>
+          </div>
+          <div id="menu-inventory" class="menu-section hidden">
+            <h2>Envanter</h2>
+            <p>Sahip olduğun renkler ve efektler burada görünür.</p>
+            <div class="inventory-group">
+              <h3>Renkler</h3>
+              <div class="inventory-grid" id="inventory-skins-grid"></div>
+            </div>
+            <div class="inventory-group">
+              <h3>Animasyonlar</h3>
+              <div class="inventory-grid" id="inventory-effects-grid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="game-over-screen" class="overlay hidden">
+        <div class="overlay-panel">
+          <h2>Oyun Bitti</h2>
+          <p>Skor: <span id="final-score">0</span></p>
+          <div class="menu-row">
+            <button id="restartBtn">Yeniden Başlat</button>
+            <button id="mainMenuBtn">Ana Menü</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
